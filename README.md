@@ -1,57 +1,44 @@
-# Tre Dean
+# Hi, I'm Tre
 ### Senior Security Engineer | Identity and Access Management
 
-My current work focuses on **Okta engineering and Passwordstate administration**, including authentication, application access, platform operations, and troubleshooting.
+I focus on **Okta engineering**, authentication, application access, platform operations, and troubleshooting. My projects explore secure access, dependable federation, phishing resistance, and application session security.
 
-This GitHub portfolio organizes my IAM projects around business problems: secure application access, dependable federation, phishing-resistant authentication, and protecting application sessions.
+## 📂 Featured IAM projects
 
-## Featured IAM projects
+- **[Okta SSO & MFA](https://github.com/TechwTre/Okta-MFA-SSO)**  
+  Consistent application access with practical sign-in controls. Centralize SSO, scope assignments, validate MFA policies, and test provisioning/deprovisioning separately.  
+  *Focus: onboarding · policy evaluation · lifecycle controls · rollback planning*
 
-### 01 · Okta SSO and MFA
-**Business problem:** Applications need consistent access controls without making everyday sign-in unnecessarily difficult.
+- **[Identity Federation & SSO](https://github.com/TechwTre/ID-Federation-SSO)**  
+  Diagnose access outages through explicit trust configuration: issuer, audience, endpoints, certificates, attributes, and request correlation. Separate SAML federation, OIDC sign-in, and service authorization.  
+  *Focus: SAML trust · OIDC flows · certificate dependencies · troubleshooting*
 
-**Solution design:** Centralize application sign-in through Okta, scope access through assignments, and validate authentication policies before rollout. Treat provisioning and deprovisioning as separate controls with their own tests.
+- **[Passwordless Authentication](https://github.com/TechwTre/Passwordless-Auth)**  
+  Reduce credential-phishing exposure while preserving usable enrollment and recovery. Evaluate FIDO2/WebAuthn, user verification, lost-device recovery, and enrollment controls against application assurance needs.  
+  *Focus: WebAuthn · recovery paths · authentication assurance · passwordless vs. phishing resistance*
 
-**Engineering focus:** Application onboarding · MFA policy evaluation · lifecycle controls · rollback planning
+- **[OAuth 2.0 & OpenID Connect](https://github.com/TechwTre/OAuth2-OpenID-Connect)**  
+  Protect sign-in and token handling across client, identity provider, and API boundaries. Use Authorization Code with PKCE through maintained libraries; test invalid redirects, expired tokens, and incorrect audiences.  
+  *Focus: OAuth 2.0 · OIDC · PKCE · token validation · negative testing*
 
-**Evidence available:** Documented engineering approach and validation criteria. Implementation scripts and observed test results are pending.
+<details>
+<summary><strong>Project evidence and validation</strong></summary>
 
-[Explore the Okta SSO and MFA project →](https://github.com/TechwTre/Okta-MFA-SSO)
+These repositories currently contain solution designs and lab plans. Production deployments and measured business outcomes are not claimed.
 
-### 02 · Identity Federation and SSO
-**Business problem:** Broken trust configuration can prevent employees from accessing business applications and create difficult-to-diagnose outages.
+| Project | Available | Evidence to add |
+|---|---|---|
+| Okta SSO & MFA | Engineering approach and validation criteria | Implementation scripts and observed results |
+| Federation & SSO | Protocol notes and failure scenarios | Reproducible configuration and captured results |
+| Passwordless | Design approach and acceptance criteria | Tenant configuration and enrollment/recovery tests |
+| OAuth 2.0 & OIDC | Security design and test cases | Runnable application and execution results |
 
-**Solution design:** Make the trust relationship explicit: issuer, audience, endpoints, certificates, attributes, and request correlation. Separate SAML federation, OIDC user sign-in, and service authorization.
+Each implemented lab should include reproducible configuration, positive and negative test results, troubleshooting notes, and rollback or cleanup steps. Business benefits remain objectives until results support them.
 
-**Engineering focus:** SAML trust · OIDC flows · certificate dependencies · sign-in troubleshooting
+</details>
 
-**Evidence available:** Protocol design notes and planned failure scenarios. Reproducible configuration and captured results are pending.
-
-[Explore the Federation and SSO project →](https://github.com/TechwTre/ID-Federation-SSO)
-
-### 03 · Passwordless Authentication
-**Business problem:** Organizations need to reduce exposure to credential phishing while preserving usable enrollment and recovery.
-
-**Solution design:** Evaluate FIDO2/WebAuthn against application assurance requirements, including user verification, lost-device recovery, and enrollment controls. Distinguish passwordless convenience from phishing resistance.
-
-**Engineering focus:** WebAuthn · authenticator enrollment · recovery paths · authentication assurance
-
-**Evidence available:** Design approach and acceptance criteria. Tenant configuration and enrollment/recovery test evidence are pending.
-
-[Explore the Passwordless Authentication project →](https://github.com/TechwTre/Passwordless-Auth)
-
-### 04 · OAuth 2.0 and OpenID Connect
-**Business problem:** Application integrations need secure sign-in and token handling across client, identity provider, and API boundaries.
-
-**Solution design:** Use Authorization Code with PKCE through a maintained library, validate tokens, and test rejection paths for invalid redirects, expired tokens, and incorrect audiences.
-
-**Engineering focus:** OAuth 2.0 · OIDC · PKCE · token validation · negative testing
-
-**Evidence available:** Security design and planned test cases. Runnable application code and execution results are pending.
-
-[Explore the OAuth 2.0 and OIDC project →](https://github.com/TechwTre/OAuth2-OpenID-Connect)
-
-## How the projects connect
+<details>
+<summary><strong>How the projects connect</strong></summary>
 
 ```mermaid
 flowchart LR
@@ -64,10 +51,8 @@ flowchart LR
 
 *Conceptual relationship between project topics, not a deployed architecture.*
 
-## Professional focus
+</details>
 
-My day-to-day specialization is Okta and Passwordstate. The public repositories above currently document solution designs and lab plans; they do not claim production deployments or measured business outcomes.
-
-For each implemented lab, the evidence target is a reproducible configuration, positive and negative test results, troubleshooting notes, and a rollback or cleanup procedure. Business benefits remain objectives until results support them.
+## 📲 Connect
 
 [LinkedIn](https://www.linkedin.com/in/trevisdean/) · Open to relevant IAM engineering roles and project conversations
