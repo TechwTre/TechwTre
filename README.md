@@ -1,4 +1,4 @@
-# Hi, I'm Tre
+# Hi, I'm Tre 👋 
 ### Senior Security Engineer | Identity and Access Management
 
 I focus on **Okta engineering**, authentication, application access, platform operations, and troubleshooting. My projects explore secure access, dependable federation, phishing resistance, and application session security.
