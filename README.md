@@ -1,24 +1,29 @@
-<h1>Hi, I am Tre a <a href="https://linkedin.com/in/trevisdean"> Senior Security Engineer(IAM)👨‍💻 </a></h1>
+# Tre Dean
+### Senior Security Engineer | Identity and Access Management
 
-<h2>📂Identity and Access Management Projects:</h2>
+I specialize in enterprise IAM, with a current focus on **Okta engineering and Passwordstate administration**. My work centers on keeping identity services reliable, troubleshooting access problems, and making authentication and privileged access controls practical to operate.
 
-- <b>Cross-IdP Federation: Okta → AWS Identity Center + Entra ID</b>
-  - [Explore the Federation Capstone](https://github.com/TechwTre/iam-portfolio/tree/main/02-aws-policy-mechanics)
-    
-- <b>AWS IAM Policy Mechanics & Evaluation Chain</b>
-  - [Explore the AWS Policy project](https://github.com/TechwTre/iam-portfolio/tree/main/02-aws-policy-mechanics)
-    
-- <b>Entra Conditional Access & PIM Governance</b>
-  - [Explore the Entra Conditional Access & PIM Governance](https://github.com/TechwTre/iam-portfolio/tree/main/04-conditional-access)
-    
-- <b>Offensive IAM: The Big IAM Challenge Writeups</b>
-  - [Explore the IAM CTF writeups](https://github.com/TechwTre/iam-portfolio/tree/main/03-big-iam-challenge)
+[Discuss an IAM role or project on LinkedIn](https://www.linkedin.com/in/trevisdean/)
 
-- <b>PowerShell + Microsoft Graph Identity Automation</b>
-  - [Explore the Graph Automation projects](https://github.com/TechwTre/iam-portfolio/tree/main/08-powershell-graph-automation)
-    
-<h2>📲Connect with me:</h2>
+## Where I focus
 
-[<img align="left" alt="Tre | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+- **Okta:** Identity Engine, application access, authentication policies, and identity troubleshooting.
+- **Privileged access:** Passwordstate administration, platform maintenance, and technical investigation.
+- **Operational delivery:** understanding system dependencies, diagnosing failures, and documenting repeatable procedures.
 
-[linkedin]: https://linkedin.com/in/trevisdean/
+## IAM project notes
+
+These repositories contain design notes and lab plans. They are separate from my professional experience; implementation evidence and test results are identified within each repository.
+
+| Project | Engineering focus |
+|---|---|
+| [Okta SSO and MFA](https://github.com/TechwTre/Okta-MFA-SSO) | Application onboarding, policy testing, lifecycle controls |
+| [Federation and SSO](https://github.com/TechwTre/ID-Federation-SSO) | SAML trust, OIDC sign-in, authentication troubleshooting |
+| [Passwordless authentication](https://github.com/TechwTre/Passwordless-Auth) | WebAuthn, enrollment, recovery, phishing resistance |
+| [OAuth 2.0 and OpenID Connect](https://github.com/TechwTre/OAuth2-OpenID-Connect) | Authorization Code with PKCE, token validation, negative testing |
+
+## Work with me
+
+I welcome conversations about **IAM engineering roles and scoped contract engagements**, particularly Okta integration and troubleshooting, authentication policy work, and Passwordstate administration.
+
+For a project conversation, share the platform, the problem to solve, the expected deliverables, and the timeline through [LinkedIn](https://www.linkedin.com/in/trevisdean/).
